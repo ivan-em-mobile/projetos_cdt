@@ -1,6 +1,6 @@
 """
 Baixa fotos de um grupo do WhatsApp Web (WhatsApp Business) e as organiza
-em uma pasta na área de trabalho.
+em uma pasta na área de trabalho. Erro ao baixar somente uma.
 
 Requisitos:
     pip install selenium webdriver-manager

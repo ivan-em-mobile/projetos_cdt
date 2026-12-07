@@ -1,5 +1,7 @@
 """
 Baixador de fotos do WhatsApp Web com Interface Gráfica (Tkinter).
+Baixa foto por vez está com erro.
+
 
 Requisitos:
     pip install selenium webdriver-manager
